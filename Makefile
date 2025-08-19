@@ -12,7 +12,7 @@ all: emacs-rtmidi.so
 
 emacs-rtmidi.so: $(O)/$(TARGET_LIB)
 	mkdir -p build
-	$(CC) $(CPPFLAGS) $(SRC_DIR)/emacs-rtmidi.cpp -o $(O)/emacs-rtmidi.so  $(LIBS)
+	$(CC) $(CPPFLAGS) $(SRC_DIR)/emacs-rtmidi.cpp -o $(O)/rtmidi.so  $(LIBS)
 
 .PHONY: test
 
