@@ -71,8 +71,8 @@ Reading messages (this will block Emacs, C-g can be used to exit the loop).
   (let ((rtmidi-instance  (rtmidi-create-input-instance)))
     (while t
       (when-let ((midi-message (rtmidi-get-message rtmidi-instance)))
-	(message "midi message:%s" midi-message)
-	(sleep-for 0.01)))
+	(message "midi message:%s" midi-message))
+	(sleep-for 0.01))
     (rtmidi-delete-input-instance rtmidi-instance)))
 ```
 
