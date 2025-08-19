@@ -11,7 +11,7 @@ Emacs lisp bindings for the RtMidi library.
 
 Clone the repository and then build.
 
-```console
+```shell
 make
 ```
 
@@ -59,7 +59,7 @@ is send.
 
 The following examples were tested using FluidSynth and VMPK.
 
-```console
+```shell
 fluidsynth -a alsa -m alsa_seq -o midi.autoconnect=1 /usr/share/sounds/sf3/default-GM.sf3
 ```
 
